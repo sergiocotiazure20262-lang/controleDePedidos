@@ -5,5 +5,5 @@ public abstract class BaseRepository<T> {
     /*
         Método abstrato
      */
-    public abstract void criar(T obj) throws Exception;
+    public abstract int criar(T obj) throws Exception;
 }
